@@ -1,0 +1,17 @@
+{
+  "short_name": "LegalSummarizer",
+  "name": "Legal Aid Summarizer",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ],
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#1e293b",
+  "display": "standalone",
+  "orientation": "portrait",
+  "description": "Extract text, generate AI legal summaries, listen to audio, and interact with the chatbot."
+}

@@ -1,0 +1,66 @@
+TITLE: Sample Court Notice — Summons in a Civil Suit
+CATEGORY: Court Notices
+DOCUMENT TYPE: Summons under Order V, Rule 1 of the Code of Civil
+Procedure (CPC), 1908
+LANGUAGE: English
+
+--------------------------------------------------------------------
+IN THE COURT OF THE CIVIL JUDGE (JUNIOR DIVISION) [SAMPLE COURT]
+[SAMPLE DISTRICT], [SAMPLE STATE]
+
+Civil Suit No.: SAMPLE/CS/2026/000-XX
+
+[Plaintiff Name] ... Plaintiff
+Versus
+[Defendant Name] ... Defendant
+
+--------------------------------------------------------------------
+SUMMONS
+
+To,
+[Defendant Name]
+[Defendant Address]
+
+Whereas [Plaintiff Name] has instituted a suit against you for
+[nature of claim, e.g., recovery of money / declaration of title to
+land], you are hereby summoned to appear in this Court in person, or
+through a duly authorized agent or pleader, on [date] at [time], to
+answer the claim.
+
+Take notice that in default of your appearance on the said date, the
+suit will proceed and be heard and determined in your absence.
+
+Given under my hand and seal of the Court, this [date].
+
+[Signature]
+[Court Seal]
+[Presiding Officer's Name and Designation]
+
+--------------------------------------------------------------------
+KEY TERMS EXPLAINED (for reference/extraction):
+- "Summons" — a formal court document informing a person that a case
+  has been filed against them and requiring their appearance on a
+  specified date.
+- "Ex parte" — if the defendant fails to appear, the court may
+  proceed and pass an order in their absence.
+- Right to appear through a lawyer ("pleader") instead of in person
+  in most civil matters.
+- A defendant who receives a summons should note the exact date,
+  time, and court location, and should consult a lawyer or the
+  nearest Legal Services Authority well before that date if unable
+  to afford one.
+
+--------------------------------------------------------------------
+FREE LEGAL AID
+Under the Legal Services Authorities Act, 1987, eligible persons
+(including those below a specified income threshold, SC/ST persons,
+women, and others) can get free legal representation through the
+District Legal Services Authority (DLSA). Helpline: NALSA 15100.
+
+--------------------------------------------------------------------
+DISCLAIMER
+This is a SAMPLE/PLACEHOLDER document created for knowledge-base
+seeding and testing purposes only. It does not represent any real
+court, case, or party. Actual summons formats vary by state and
+court; recipients of a real summons should seek legal advice promptly
+and not miss the stated date.

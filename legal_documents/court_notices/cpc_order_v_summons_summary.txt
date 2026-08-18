@@ -1,0 +1,80 @@
+TITLE: Code of Civil Procedure, 1908 — Order V (Issue & Service of
+Summons) — Reference Summary
+CATEGORY: Court Notices / Procedure
+JURISDICTION: India (Central Procedural Law)
+LANGUAGE: English
+
+--------------------------------------------------------------------
+SECTION 1: WHAT A SUMMONS IS
+--------------------------------------------------------------------
+When a civil suit is filed against a person, the court issues a
+"summons" — a formal document informing the defendant of the case
+and requiring them to appear (in person or through a lawyer) and
+answer the claim, usually by filing a written statement.
+
+--------------------------------------------------------------------
+SECTION 2: TIMELINE TO RESPOND (RULE 1)
+--------------------------------------------------------------------
+A defendant who is served a summons must appear and file a written
+statement of defence within 30 days from the date of service. If
+this is missed, the court may still allow the written statement to
+be filed later (for recorded reasons, with costs), but not later
+than 120 days from the date of service — after which the right to
+file a written statement is forfeited.
+
+--------------------------------------------------------------------
+SECTION 3: HOW SUMMONS MUST BE SERVED (RULES 9-19)
+--------------------------------------------------------------------
+Service is generally attempted in this order of preference:
+1. Personal service — delivered directly to the defendant, or to an
+   authorized agent
+2. Service on an adult family member residing with the defendant, if
+   the defendant cannot be found at their residence within a
+   reasonable time
+3. Service by registered post with acknowledgement due (in addition
+   to personal service attempts)
+4. Substituted service (Rule 17) — if the defendant refuses to accept
+   the summons, or cannot be found despite due diligence, the serving
+   officer affixes a copy on the outer door or a conspicuous part of
+   the defendant's residence/workplace, and reports this to the court
+
+--------------------------------------------------------------------
+SECTION 4: SPECIAL SITUATIONS
+--------------------------------------------------------------------
+- Defendant outside the court's jurisdiction — the issuing court can
+  route the summons to a court within whose jurisdiction the
+  defendant resides, for service there.
+- Defendant is a company/corporation — service follows different
+  rules (typically on an officer, secretary, or registered address),
+  not the same as service on an individual.
+- Defendant is avoiding service — if the court is satisfied the
+  defendant is deliberately evading service, it may order substituted
+  service (Rule 20), including publication in a newspaper in serious
+  cases.
+
+--------------------------------------------------------------------
+SECTION 5: CONSEQUENCE OF NOT RESPONDING
+--------------------------------------------------------------------
+If the defendant does not appear on the date fixed despite proper
+service, the court may proceed "ex parte" — hearing and deciding the
+case in the defendant's absence. Objections to how a summons was
+served must generally be raised at the earliest opportunity, or the
+right to object may be treated as waived.
+
+--------------------------------------------------------------------
+SECTION 6: WHAT A DEFENDANT SHOULD DO ON RECEIVING A SUMMONS
+--------------------------------------------------------------------
+1. Note the exact date, time, and court/venue mentioned
+2. Check whether the summons was properly addressed and served
+3. Consult a lawyer, or the nearest District Legal Services Authority
+   (DLSA) if unable to afford one, well before the appearance date
+4. Do not ignore the summons — non-appearance can lead to an ex
+   parte order against you
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This is a simplified reference summary of Order V of the CPC, 1908,
+for general awareness and retrieval purposes only. It is not a
+substitute for the official statutory text or professional legal
+advice.

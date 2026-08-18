@@ -1,0 +1,59 @@
+TITLE: RBI Master Circular — Prudential Norms on Income Recognition,
+Asset Classification & Provisioning (IRACP) — Reference Summary
+CATEGORY: Government Circulars
+ISSUING AUTHORITY: Reserve Bank of India
+LANGUAGE: English
+
+--------------------------------------------------------------------
+BACKGROUND
+--------------------------------------------------------------------
+RBI periodically issues a Master Circular consolidating its rules on
+how banks must classify loan accounts (standard, SMA, NPA) and how
+much provisioning (reserve funds) banks must set aside against bad
+loans. The current framework builds on RBI's November 2021
+clarification circular (RBI/2021-2022/125) and the October 2021
+Master Circular on IRACP norms.
+
+--------------------------------------------------------------------
+KEY RULES FOR BORROWERS TO UNDERSTAND
+--------------------------------------------------------------------
+1. Classification is automated and continuous — banks flag accounts
+   as overdue/SMA/NPA as part of their day-end processing, based on
+   the exact due date in the loan agreement, not on a monthly or
+   ad-hoc review.
+
+2. The 90-day overdue rule is a hard cutoff — once interest or
+   principal remains unpaid for more than 90 continuous days
+   (or the account is "out of order" for 90 days in the case of
+   cash credit/overdraft), the account must be classified NPA;
+   banks do not have discretion to delay this classification.
+
+3. Upgrading out of NPA status — an account already classified as
+   NPA can be upgraded back to "standard" only after the borrower
+   clears the ENTIRE arrears (not just partial or interest-only
+   payment), unless a formal, RBI-compliant restructuring has been
+   approved.
+
+4. Loan agreements must disclose classification terms — banks are
+   required to clearly specify due dates, repayment frequency, and
+   examples of SMA/NPA classification in the loan agreement, and
+   communicate this to the borrower at sanction and at any later
+   change in terms.
+
+--------------------------------------------------------------------
+WHY THIS MATTERS FOR A BORROWER
+--------------------------------------------------------------------
+NPA classification is often the trigger point for a bank to issue a
+SARFAESI Section 13(2) demand notice or begin other recovery action.
+Understanding the 90-day rule helps a borrower recognize how much
+time they realistically have to cure a default (or seek restructuring
+/ OTS) before formal recovery proceedings can begin.
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This is a simplified reference summary of a real regulatory framework,
+prepared for general awareness and retrieval purposes only. It is not
+the official circular text. Refer to the current RBI Master
+Circular/Master Direction on IRACP norms at www.rbi.org.in for
+authoritative, up-to-date provisions.

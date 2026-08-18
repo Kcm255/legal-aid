@@ -1,0 +1,81 @@
+TITLE: Consumer Protection Act, 2019 — Key Provisions Reference
+CATEGORY: Acts
+JURISDICTION: India (Central Act)
+LANGUAGE: English
+LAST UPDATED: 2024
+
+--------------------------------------------------------------------
+SECTION 1: PURPOSE AND SCOPE
+--------------------------------------------------------------------
+The Consumer Protection Act, 2019 protects the interests of consumers
+by establishing authorities for timely and effective administration
+and settlement of consumer disputes. It replaced the earlier 1986 Act
+and introduced provisions for e-commerce, product liability, and
+misleading advertisements.
+
+--------------------------------------------------------------------
+SECTION 2: KEY DEFINITIONS
+--------------------------------------------------------------------
+- "Consumer" means a person who buys goods or hires/avails services
+  for consideration, and includes any user of such goods or services
+  with the buyer's approval, but does not include a person who
+  obtains goods for resale or commercial purpose.
+- "Deficiency" means any fault, imperfection, shortcoming, or
+  inadequacy in the quality, nature, or manner of performance of a
+  service.
+- "Unfair Trade Practice" includes false representation of goods or
+  services, misleading advertisements, and hoarding or refusal to
+  sell goods available for sale.
+
+--------------------------------------------------------------------
+SECTION 3: CONSUMER DISPUTE REDRESSAL COMMISSIONS
+--------------------------------------------------------------------
+A three-tier quasi-judicial structure hears consumer complaints:
+
+1. District Commission — complaints where the value of goods/services
+   paid as consideration does not exceed Rs. 50 lakh.
+2. State Commission — complaints where the value exceeds Rs. 50 lakh
+   but does not exceed Rs. 2 crore; also hears appeals from District
+   Commission orders.
+3. National Commission — complaints exceeding Rs. 2 crore; also hears
+   appeals from State Commission orders.
+
+--------------------------------------------------------------------
+SECTION 4: FILING A COMPLAINT
+--------------------------------------------------------------------
+A complaint may be filed by the consumer, a recognized consumer
+association, the Central or State Government, or one or more
+consumers on behalf of a group with the same interest. A complaint
+must ordinarily be filed within two years from the date the cause of
+action arose, though delay may be condoned for sufficient cause.
+
+No court fee is required for complaints valued up to Rs. 5 lakh.
+Complaints may be filed electronically, and hearings may be conducted
+through video-conferencing.
+
+--------------------------------------------------------------------
+SECTION 5: REMEDIES AVAILABLE
+--------------------------------------------------------------------
+A Commission may direct the opposite party to:
+- Remove the defect or deficiency
+- Replace the goods
+- Refund the price/charges paid
+- Pay compensation for loss or injury suffered
+- Discontinue the unfair trade practice
+- Pay punitive damages in appropriate cases
+
+--------------------------------------------------------------------
+SECTION 6: PRODUCT LIABILITY
+--------------------------------------------------------------------
+A product manufacturer, seller, or service provider may be held
+liable for harm caused by a defective product or deficient service,
+including manufacturing defects, design defects, or inadequate
+instructions/warnings.
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This is a simplified reference summary for general awareness and
+retrieval purposes only. It is not a substitute for the official
+text of the Act or professional legal advice. For the authoritative
+text, consult the Gazette of India notification or www.indiacode.nic.in.

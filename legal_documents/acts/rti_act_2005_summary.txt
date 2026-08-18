@@ -1,0 +1,98 @@
+TITLE: Right to Information Act, 2005 — Key Provisions Reference
+CATEGORY: Acts
+JURISDICTION: India (Central Act)
+LANGUAGE: English
+
+--------------------------------------------------------------------
+SECTION 1: PURPOSE
+--------------------------------------------------------------------
+The RTI Act, 2005 gives every citizen the right to request information
+from public authorities (government departments, PSUs, and bodies
+substantially funded by the government), to promote transparency and
+accountability in governance.
+
+--------------------------------------------------------------------
+SECTION 2: KEY DEFINITIONS
+--------------------------------------------------------------------
+- "Public Authority" (Section 2(h)) — any body of self-government
+  established by the Constitution, by Parliament, by a state
+  legislature, or by government notification, including bodies
+  substantially financed by government funds.
+- "Public Information Officer" (PIO) — the official designated by
+  each public authority to receive RTI applications and provide
+  information.
+- "Information" (Section 2(f)) — includes records, documents,
+  memos, emails, opinions, advice, press releases, circulars, orders,
+  logbooks, contracts, reports, papers, samples, and data held in
+  electronic form.
+
+--------------------------------------------------------------------
+SECTION 3: RIGHT TO INFORMATION (SECTION 3)
+--------------------------------------------------------------------
+Every citizen has the right to request information from a public
+authority without needing to give any reason for the request.
+
+--------------------------------------------------------------------
+SECTION 4: HOW TO FILE AN APPLICATION
+--------------------------------------------------------------------
+- Applications may be made in writing or electronically, in English,
+  Hindi, or the official language of the area, addressed to the PIO.
+- A prescribed fee (typically Rs. 10) applies; persons below the
+  poverty line are exempt.
+- If a citizen cannot write the application, the PIO must render
+  reasonable assistance to reduce the request to writing.
+
+--------------------------------------------------------------------
+SECTION 5: RESPONSE TIMELINES
+--------------------------------------------------------------------
+- Standard requests: information must be provided within 30 days of
+  receipt of the application.
+- Requests concerning life or liberty of a person: information must
+  be provided within 48 hours.
+- If the request is transferred to another public authority holding
+  the information, the timeline is 35 days.
+- Failure to respond within the timeline is deemed a refusal, which
+  can be appealed.
+
+--------------------------------------------------------------------
+SECTION 6: PROACTIVE DISCLOSURE (SECTION 4)
+--------------------------------------------------------------------
+Every public authority must proactively publish, without needing a
+request: its organisational structure, functions and duties, powers
+of officers, budget, subsidy programmes, and manner of decision-making.
+
+--------------------------------------------------------------------
+SECTION 7: EXEMPTIONS (SECTION 8)
+--------------------------------------------------------------------
+Certain categories of information are exempt from disclosure,
+including information affecting national security, sovereignty,
+ongoing investigations, cabinet papers, and personal information
+with no public interest. Even exempt information may be disclosed if
+public interest outweighs the harm from disclosure.
+
+--------------------------------------------------------------------
+SECTION 8: APPEALS
+--------------------------------------------------------------------
+- First Appeal — if unsatisfied with the PIO's response (or no
+  response within 30 days), the applicant may appeal to the First
+  Appellate Authority within the same public authority, within 30
+  days of the response (or expiry of the timeline).
+- Second Appeal — if unsatisfied with the First Appeal decision, the
+  applicant may approach the State or Central Information Commission
+  within 90 days.
+
+--------------------------------------------------------------------
+SECTION 9: PENALTIES (SECTION 20)
+--------------------------------------------------------------------
+The Information Commission may impose a penalty of up to Rs. 250 per
+day of delay (subject to a maximum of Rs. 25,000) on a PIO who,
+without reasonable cause, refuses to receive an application, delays
+information, or provides incorrect/incomplete/misleading information.
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This is a simplified reference summary for general awareness and
+retrieval purposes only. It is not a substitute for the official text
+of the Act or professional legal advice. For the authoritative text,
+consult www.rti.gov.in or www.indiacode.nic.in.

@@ -1,0 +1,58 @@
+TITLE: Sample Circular — Grievance Redressal Mechanism for Bank Customers
+CATEGORY: Government Circulars
+ISSUING AUTHORITY: Reserve Bank of India (Sample/Placeholder)
+LANGUAGE: English
+
+--------------------------------------------------------------------
+Circular No.: SAMPLE/RBI/CO/2026-XX
+Date: [DD/MM/YYYY]
+To: All Scheduled Commercial Banks, Regional Rural Banks, Cooperative Banks
+
+Subject: Strengthening of Grievance Redressal Mechanism and Internal
+Ombudsman Framework
+
+--------------------------------------------------------------------
+BODY (SAMPLE LANGUAGE):
+
+1. PURPOSE
+   This circular reiterates the requirement for all regulated
+   entities to maintain an effective, time-bound customer grievance
+   redressal mechanism, in line with the Reserve Bank - Integrated
+   Ombudsman Scheme.
+
+2. TIMELINES FOR RESOLUTION
+   a) Every bank branch must acknowledge a customer complaint within
+      3 working days of receipt.
+   b) The bank must resolve or provide a final response to the
+      complaint within 30 days from the date of receipt.
+   c) If the customer is not satisfied with the response, or does
+      not receive a response within 30 days, the customer may
+      escalate the complaint to the RBI Ombudsman for that
+      jurisdiction, free of cost.
+
+3. MANDATORY DISPLAY REQUIREMENTS
+   Every branch must prominently display:
+   - Name and contact details of the Nodal Officer for grievance
+     redressal
+   - Procedure for filing a complaint
+   - Contact details of the RBI Ombudsman office having jurisdiction
+
+4. RECORD-KEEPING
+   Banks must maintain a register of all complaints received,
+   including date of receipt, nature of complaint, and date/manner
+   of resolution, for inspection by RBI officials.
+
+5. ESCALATION PATH FOR CUSTOMERS (for reference/extraction)
+   Step 1: File written complaint with the branch/bank's grievance
+           cell.
+   Step 2: If unresolved in 30 days, file complaint with the RBI
+           Ombudsman (online at cms.rbi.org.in, or by post — no fee).
+   Step 3: If still unresolved, an appeal lies with the Appellate
+           Authority in RBI.
+
+--------------------------------------------------------------------
+DISCLAIMER
+This is a SAMPLE/PLACEHOLDER circular created for knowledge-base
+seeding and testing purposes only. It is illustrative of the format
+and content of real RBI circulars but is not an authentic regulatory
+document. For actual, current circulars, refer to www.rbi.org.in.

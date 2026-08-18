@@ -1,0 +1,80 @@
+TITLE: RBI Guidelines on Loan Recovery, NPA Classification & Fair
+Practices — Reference Summary
+CATEGORY: Banking Notices / Guidelines
+ISSUING AUTHORITY: Reserve Bank of India
+LANGUAGE: English
+
+--------------------------------------------------------------------
+SECTION 1: WHAT MAKES A LOAN "NPA"
+--------------------------------------------------------------------
+Under RBI's prudential norms, a loan/advance becomes a Non-Performing
+Asset (NPA) if interest and/or principal remains overdue for more
+than 90 days. Specific rules apply for different loan types:
+- Term loans: overdue for more than 90 days
+- Cash Credit/Overdraft accounts: "out of order" for 90 continuous
+  days (no credits, or credits insufficient to cover interest debited)
+- Agricultural/crop loans: overdue for two crop seasons (short
+  duration crops) or one crop season (long duration crops) —
+  agricultural NPA timelines can be longer than 90 days
+
+--------------------------------------------------------------------
+SECTION 2: SMA CLASSIFICATION (EARLY WARNING STAGE)
+--------------------------------------------------------------------
+Before an account becomes an NPA, banks must flag early stress as a
+"Special Mention Account" (SMA):
+- SMA-0: overdue up to 30 days
+- SMA-1: overdue 31-60 days
+- SMA-2: overdue 61-90 days
+- Beyond 90 days overdue → classified as NPA
+
+Borrowers should treat an SMA-1/SMA-2 notification as an early
+warning to contact the bank before the account slips into NPA
+status and recovery/SARFAESI proceedings begin.
+
+--------------------------------------------------------------------
+SECTION 3: FAIR PRACTICES IN RECOVERY
+--------------------------------------------------------------------
+RBI's Fair Practices Code for lenders requires that:
+- Recovery agents identify themselves and carry authorization from
+  the bank when visiting a borrower
+- Recovery calls/visits must be made only between 7 AM and 7 PM
+- Borrowers must not be subjected to harassment, intimidation, use
+  of muscle power, or humiliation for loan recovery
+- Every recovery notice must clearly state the outstanding amount,
+  how it was calculated, and the borrower's rights and options
+
+Borrowers facing coercive or abusive recovery tactics may file a
+complaint with the bank's grievance cell, and if unresolved, escalate
+to the RBI Ombudsman.
+
+--------------------------------------------------------------------
+SECTION 4: OPTIONS BEFORE AN ACCOUNT BECOMES NPA / DURING RECOVERY
+--------------------------------------------------------------------
+- Restructuring: requesting the bank to revise EMI amount, tenure, or
+  moratorium, particularly in cases of genuine financial hardship
+- One-Time Settlement (OTS): negotiating a lump-sum settlement, often
+  at a discount to the outstanding amount, offered at the bank's
+  discretion — not a legal right of the borrower
+- Lok Adalat: banks often refer smaller NPA accounts to Lok Adalats
+  for amicable, low-cost settlement
+- Approaching the RBI Ombudsman if the recovery process itself
+  violates fair practice norms
+
+--------------------------------------------------------------------
+SECTION 5: WHAT HAPPENS AFTER NPA CLASSIFICATION
+--------------------------------------------------------------------
+Once an account is an NPA, secured creditors covered under the
+SARFAESI Act may proceed to issue a Section 13(2) demand notice (see
+SARFAESI Act reference document) and, if unresolved, enforce the
+security interest under Section 13(4). Loans without a qualifying
+security interest, or lenders not covered by SARFAESI, must instead
+pursue recovery through the Debts Recovery Tribunal or a civil court.
+
+--------------------------------------------------------------------
+DISCLAIMER
+--------------------------------------------------------------------
+This is a simplified reference summary of general RBI norms for
+awareness and retrieval purposes only. Specific circular numbers,
+dates, and numeric thresholds are periodically revised by RBI; verify
+against the current RBI Master Circular/Directions on rbi.org.in
+before relying on this for a specific case.

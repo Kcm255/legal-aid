@@ -1,0 +1,62 @@
+TITLE: Sample Land Record Document — Mutation Order (7/12 Extract Update)
+CATEGORY: Land Records
+DOCUMENT TYPE: Mutation Order (Fer-fār / Mutation Entry) — Revenue
+Department
+LANGUAGE: English
+NOTE: In Maharashtra and several states, this record is commonly
+called the "7/12 Utara" (Satbara Extract).
+
+--------------------------------------------------------------------
+OFFICE OF THE TALATHI / VILLAGE REVENUE OFFICER
+[SAMPLE TALUKA], [SAMPLE DISTRICT]
+
+Mutation Entry No.: SAMPLE/MUT/2026/000-XX
+Survey/Gat No.: [Survey Number]
+Village: [Village Name]
+
+--------------------------------------------------------------------
+ORDER (SAMPLE LANGUAGE):
+
+Whereas an application was received for mutation of the land record
+in respect of Survey No. [XXX], situated at [Village], following
+[reason — e.g., inheritance / registered sale deed dated DD/MM/YYYY /
+partition], notice was issued to all concerned parties under the
+Maharashtra Land Revenue Code (or applicable state Land Revenue Code),
+and no objection was received within the statutory period of 15 days
+(or objections were heard and disposed of as recorded below).
+
+It is hereby ordered that the 7/12 extract (Record of Rights) for
+Survey No. [XXX] be updated as follows:
+
+  Previous Holder(s): [Name(s)]
+  New Holder(s): [Name(s)]
+  Nature of Change: [e.g., Sale / Inheritance / Partition / Gift]
+  Area Affected: [Area in hectares/acres]
+  Date of Order: [DD/MM/YYYY]
+
+This entry shall be certified and incorporated into the Record of
+Rights (ROR) and the 7/12 extract shall be reissued accordingly.
+
+--------------------------------------------------------------------
+KEY TERMS EXPLAINED (for reference/extraction):
+- "7/12 Extract (Satbara Utara)" — the primary land ownership and
+  cultivation record in Maharashtra, showing owner name(s), survey
+  number, area, and crop/usage details.
+- "Mutation" — the process of updating land records to reflect a
+  change in ownership (due to sale, inheritance, gift, or partition).
+- Mutation does NOT itself create ownership — it is a revenue record
+  update following a valid transfer (e.g., a registered sale deed or
+  succession); disputes over the underlying title are decided by
+  civil courts, not revenue authorities.
+- A person aggrieved by a mutation order may file an appeal before
+  the Sub-Divisional Officer (SDO) or Collector within the limitation
+  period specified under the applicable state Land Revenue Code.
+
+--------------------------------------------------------------------
+DISCLAIMER
+This is a SAMPLE/PLACEHOLDER document created for knowledge-base
+seeding and testing purposes only. It does not represent any real
+survey number, land, or person. Land record formats and procedures
+vary significantly by state; for actual records, consult the state's
+e-governance land records portal (e.g., Bhulekh / Mahabhumi) or the
+local Talathi/Patwari office.
